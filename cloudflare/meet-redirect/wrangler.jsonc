@@ -1,0 +1,10 @@
+{
+  "name": "dophera-meet-redirect",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-11",
+  "workers_dev": false,
+  "route": {
+    "pattern": "dophera.tech/meet/*",
+    "zone_name": "dophera.tech"
+  }
+}
