@@ -34,7 +34,8 @@
 **Interfaces:**
 - Produces: `/intern-onboarding` URL and social preview metadata.
 
-- [ ] Add Jekyll front matter with `permalink: /intern-onboarding`.
-- [ ] Add title, description, Open Graph and Twitter metadata using `https://dophera.tech/assets/social/og-image.png`.
-- [ ] Add the exact Google Forms URL to `window.location.replace` and a zero-second meta refresh; keep `<body>` empty.
-- [ ] Publish to `main`; verify the live route returns the expected redirect and the image returns HTTP 200.
+- [x] Add Jekyll front matter with `permalink: /intern-onboarding`.
+- [x] Add title, description, Open Graph and Twitter metadata using `https://dophera.tech/assets/social/og-image.png`.
+- [x] Add the exact Google Forms URL to `window.location.replace` and a zero-second meta refresh; keep `<body>` empty.
+- [x] Publish to `main`; verify the live route returns the expected redirect and the image returns HTTP 200.
+
